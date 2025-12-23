@@ -1,0 +1,93 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e0f7fa; /* Light blue background */
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #ffffff; /* White card-like container */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title and Instructions */
+h1 {
+    font-size: 2.5rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Image Styles */
+img {
+    max-width: 300px; /* Limit the width */
+    height: auto;     /* Maintain aspect ratio */
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+/* Button Styles */
+.buttons {
+    margin: 20px 0;
+}
+
+button {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #007bff; /* Blue tone */
+    color: white;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button Hover Effects */
+button:hover {
+    background-color: #0056b3; /* Darker blue for hover */
+    transform: scale(1.1);
+}
+
+/* Feedback Message */
+#message {
+    font-size: 1.2rem;
+    margin-top: 20px;
+    color: #555;
+}
+
+/* Score and Lives */
+#score {
+    font-size: 1.5rem;
+    color: #444;
+}
+
+#lives {
+    font-size: 1.5rem;
+    color: #444;
+}
+
+/* Flash Effect Styles */
+body.correct-flash {
+    background-color: #a4e9b4; /* Light green for correct */
+    transition: background-color 0.5s;
+}
+
+body.wrong-flash {
+    background-color: #fab5ba; /* Light red for wrong */
+    transition: background-color 0.5s;
+}
+

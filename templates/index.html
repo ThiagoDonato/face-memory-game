@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Face Memory Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Face Memory Game</h1>
+        <p class="instructions">Click "Seen" if you think you've seen this face before, or "New" if you think it's new!</p>
+
+        <!-- Image Display -->
+        <img id="face" src="{{ url_for('static', filename='images/face_1.jpg') }}" alt="Face Image">
+
+        <!-- Buttons -->
+        <div class="buttons">
+            <button id="seen-btn">Seen</button>
+            <button id="new-btn">New</button>
+        </div>
+
+        <!-- Message -->
+        <p id="message"></p>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
+
